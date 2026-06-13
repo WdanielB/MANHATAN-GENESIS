@@ -1,0 +1,24 @@
+# --- API ---
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-dotenv==1.0.1
+
+# --- Persistencia ---
+supabase==2.11.0
+
+# --- Simulación ---
+simpy==4.1.1
+numpy==2.2.1
+pandas==2.2.3
+scipy==1.15.0
+
+# --- Optimización / ML ---
+ortools==9.12.4544      # CP-SAT (job-shop warm-start)
+deap==1.4.1             # Algoritmo Genético
+scikit-learn==1.6.0
+xgboost==2.1.3          # Predictor de demoras
+
+# --- (Opcional, vía RL futura) ---
+# stable-baselines3==2.4.0

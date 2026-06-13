@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.json.bak
+backend/app/ml/_delay_model.json
+
+# Env
+.env
+.env.local
+*.local
+
+# Node / Next
+node_modules/
+.next/
+out/
+next-env.d.ts
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Logs / build artifacts / scratch
+*.log
+*.tsbuildinfo
+backend/demo_run.json
+backend/demo_run_tpr.json
+.claude/scheduled_tasks.lock
